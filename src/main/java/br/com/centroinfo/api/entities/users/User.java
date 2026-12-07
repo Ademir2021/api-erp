@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import java.util.Collection;
 import java.util.List;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
+
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -12,6 +14,7 @@ import org.springframework.security.core.userdetails.UserDetails;
 @Table(name = "users")
 @Entity(name = "users")
 @Getter
+@Setter 
 @NoArgsConstructor
 
 public class User implements UserDetails {
