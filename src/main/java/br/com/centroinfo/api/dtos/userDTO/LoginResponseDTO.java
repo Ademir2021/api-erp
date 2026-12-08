@@ -2,12 +2,6 @@ package br.com.centroinfo.api.dtos.userDTO;
 
 import java.util.List;
 
-// public record LoginResponseDTO(
-//     String token,
-//     String role
-//     ) {
-// }
-
 public class LoginResponseDTO {
 
     private Long id;

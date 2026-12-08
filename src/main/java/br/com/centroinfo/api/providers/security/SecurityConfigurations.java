@@ -30,6 +30,7 @@ public class SecurityConfigurations {
                         .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                         .requestMatchers(HttpMethod.POST, "/auth/login").permitAll()
                         .requestMatchers(HttpMethod.POST, "/auth/register").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/auth/recover").permitAll()
                         .requestMatchers(HttpMethod.PUT, "/auth/update/**").hasAnyRole("USER")
                         .requestMatchers(HttpMethod.GET, "/auth/users").hasAnyRole("ADMIN")
                         .requestMatchers(HttpMethod.POST, "/brand").hasRole("ADMIN")
